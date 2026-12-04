@@ -1,3 +1,5 @@
+![Waraku Chise wallpaper preview](assets/loading.jpg)
+
 # Waraku Chise
 
 A Blue Archive web wallpaper for Wallpaper Engine.
